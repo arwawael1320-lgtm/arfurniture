@@ -8,18 +8,10 @@
   <style>
     body { margin: 0; font-family: sans-serif; }
     model-viewer { width: 100vw; height: 100vh; }
-    #ar-button {
-      position: absolute; bottom: 24px; left: 50%;
-      transform: translateX(-50%);
-      background: #1a73e8; color: white; border: none;
-      padding: 14px 28px; font-size: 18px;
-      border-radius: 28px;
-    }
   </style>
 </head>
 <body>
-  <model-viewer src="AR.glb" alt="Furniture model" ar ar-modes="scene-viewer webxr quick-look" ar-scale="auto" camera-controls auto-rotate shadow-intensity="1">
-    <button slot="ar-button" id="ar-button">View in AR</button>
+  <model-viewer src="AR.glb" alt="Furniture model" ar ar-modes="webxr scene-viewer quick-look" camera-controls auto-rotate shadow-intensity="1">
   </model-viewer>
 </body>
 </html>
